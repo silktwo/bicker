@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Codegraph local index (symlink to user-local path)
+.codegraph
+
+# Logs
+*.log
